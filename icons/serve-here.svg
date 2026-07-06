@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- V3: 大地球＋橫貫網址列（參考圖二構圖） -->
+  <rect x="0" y="0" width="1024" height="1024" rx="230" fill="#f5f5f7"/>
+  <g stroke="#2b2b2e" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 大線框地球 -->
+    <circle cx="512" cy="512" r="330" stroke-width="44"/>
+    <ellipse cx="512" cy="512" rx="150" ry="330" stroke-width="30"/>
+    <path d="M 240 330 Q 512 240 784 330" stroke-width="28"/>
+    <path d="M 240 694 Q 512 784 784 694" stroke-width="28"/>
+  </g>
+  <!-- 網址列（實心底把地球中段蓋掉） -->
+  <rect x="110" y="428" width="804" height="168" rx="48" fill="#f5f5f7" stroke="#2b2b2e" stroke-width="38"/>
+  <text x="170" y="546" font-family="Menlo, Monaco, monospace" font-weight="bold" font-size="88" fill="#2b2b2e">http://</text>
+  <!-- 放大鏡 -->
+  <circle cx="812" cy="500" r="38" fill="none" stroke="#2b2b2e" stroke-width="26"/>
+  <line x1="838" y1="528" x2="866" y2="556" stroke="#2b2b2e" stroke-width="26" stroke-linecap="round"/>
+</svg>

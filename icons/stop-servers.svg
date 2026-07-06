@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Stop Servers: 灰階線稿八角形停止標誌＋中央停止方塊（與 V3 成套） -->
+  <rect x="0" y="0" width="1024" height="1024" rx="230" fill="#f5f5f7"/>
+  <polygon points="642,198 826,382 826,642 642,826 382,826 198,642 198,382 382,198"
+           fill="none" stroke="#2b2b2e" stroke-width="44" stroke-linejoin="round"/>
+  <rect x="432" y="432" width="160" height="160" rx="18" fill="#2b2b2e"/>
+</svg>
